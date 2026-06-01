@@ -16,6 +16,11 @@ server.log
 server.err
 backend.log
 
+# Utility/temp files
+response.json
+tmp_line_view.py
+schema-safe.sql
+
 # OS
 .DS_Store
 Thumbs.db
