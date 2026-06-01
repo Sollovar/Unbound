@@ -1,0 +1,21 @@
+# Environment — never commit real secrets
+.env
+
+# Compiled binaries
+*.exe
+*.out
+api
+app
+backend
+bin/
+
+# Logs
+*.log
+*.err
+server.log
+server.err
+backend.log
+
+# OS
+.DS_Store
+Thumbs.db
